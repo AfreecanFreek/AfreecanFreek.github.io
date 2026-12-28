@@ -1,0 +1,75 @@
+/* CLAUDE BEGIN */
+body {
+  margin: 0;
+  padding: 1rem;
+  background-color: #e6f1fc;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+h1,
+h2 {
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: 1.1rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#map,
+#raster {
+  display: block;
+  width: 560px;
+  height: 360px;
+  background-color: #fff;
+}
+
+/* stół i układanka: siatka 4 x 4, pole = 140 x 90 px */
+#table,
+#board {
+  display: grid;
+  grid-template-columns: repeat(4, 140px);
+  grid-template-rows: repeat(4, 90px);
+  width: 560px;
+  height: 360px;
+}
+
+#table {
+  gap: 6px;
+  width: 578px;
+  height: 378px;
+  background-color: #c9a77c;
+}
+
+#board {
+  background-color: #fff;
+}
+
+.slot {
+  outline: 1px dashed #8aa;
+}
+
+.slot.drag-over {
+  background-color: #b8e0b8;
+}
+
+.piece {
+  display: block;
+  cursor: grab;
+}
+/* CLAUDE END */
